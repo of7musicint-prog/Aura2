@@ -1,0 +1,909 @@
+[
+  {
+    "text": "alert(t(\"alert_err_general\") + errData.error);",
+    "type": "raw-text",
+    "lines": [
+      1994,
+      2018,
+      2035
+    ]
+  },
+  {
+    "text": "console.error(err);",
+    "type": "raw-text",
+    "lines": [
+      1934,
+      1973
+    ]
+  },
+  {
+    "text": "setSelectedBuyPlan(plan);",
+    "type": "raw-text",
+    "lines": [
+      2831,
+      6907
+    ]
+  },
+  {
+    "text": "Error saving language preference to user account:",
+    "type": "string",
+    "lines": [
+      291
+    ]
+  },
+  {
+    "text": "console.error(\"Error saving language preference to user account:\", error);",
+    "type": "raw-text",
+    "lines": [
+      291
+    ]
+  },
+  {
+    "text": "Error fetching active languages:",
+    "type": "string",
+    "lines": [
+      308
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching active languages:\", error);",
+    "type": "raw-text",
+    "lines": [
+      308
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_toggle_lang\"));",
+    "type": "raw-text",
+    "lines": [
+      329
+    ]
+  },
+  {
+    "text": "Error toggling language active status:",
+    "type": "string",
+    "lines": [
+      332
+    ]
+  },
+  {
+    "text": "console.error(\"Error toggling language active status:\", err);",
+    "type": "raw-text",
+    "lines": [
+      332
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_save_translations\"));",
+    "type": "raw-text",
+    "lines": [
+      351
+    ]
+  },
+  {
+    "text": "Error saving translations:",
+    "type": "string",
+    "lines": [
+      354
+    ]
+  },
+  {
+    "text": "console.error(\"Error saving translations:\", err);",
+    "type": "raw-text",
+    "lines": [
+      354
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_add_language\"));",
+    "type": "raw-text",
+    "lines": [
+      389
+    ]
+  },
+  {
+    "text": "Error adding language:",
+    "type": "string",
+    "lines": [
+      392
+    ]
+  },
+  {
+    "text": "console.error(\"Error adding language:\", err);",
+    "type": "raw-text",
+    "lines": [
+      392
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_delete_language\"));",
+    "type": "raw-text",
+    "lines": [
+      420
+    ]
+  },
+  {
+    "text": "Error deleting language:",
+    "type": "string",
+    "lines": [
+      423
+    ]
+  },
+  {
+    "text": "console.error(\"Error deleting language:\", err);",
+    "type": "raw-text",
+    "lines": [
+      423
+    ]
+  },
+  {
+    "text": "soporte@auramining.io",
+    "type": "string",
+    "lines": [
+      454
+    ]
+  },
+  {
+    "text": "type: 'success' | 'error' | 'idle' | 'checking' | 'verified';",
+    "type": "raw-text",
+    "lines": [
+      595
+    ]
+  },
+  {
+    "text": "type: 'idle' | 'success' | 'error' | 'loading';",
+    "type": "raw-text",
+    "lines": [
+      603
+    ]
+  },
+  {
+    "text": "Error fetching admin data:",
+    "type": "string",
+    "lines": [
+      878
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching admin data:\", err);",
+    "type": "raw-text",
+    "lines": [
+      878
+    ]
+  },
+  {
+    "text": "[AUTH] Error getting session for fetchUserProfile:",
+    "type": "string",
+    "lines": [
+      927
+    ]
+  },
+  {
+    "text": "console.warn(\"[AUTH] Error getting session for fetchUserProfile:\", se);",
+    "type": "raw-text",
+    "lines": [
+      927
+    ]
+  },
+  {
+    "text": "Error updating user profile from cloud:",
+    "type": "string",
+    "lines": [
+      948
+    ]
+  },
+  {
+    "text": "console.error(\"Error updating user profile from cloud:\", err);",
+    "type": "raw-text",
+    "lines": [
+      948
+    ]
+  },
+  {
+    "text": "Error fetching AI conversations:",
+    "type": "string",
+    "lines": [
+      977
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching AI conversations:\", err);",
+    "type": "raw-text",
+    "lines": [
+      977
+    ]
+  },
+  {
+    "text": "Error fetching conversation messages:",
+    "type": "string",
+    "lines": [
+      1009
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching conversation messages:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1009
+    ]
+  },
+  {
+    "text": "Error creating new AI conversation:",
+    "type": "string",
+    "lines": [
+      1046
+    ]
+  },
+  {
+    "text": "console.error(\"Error creating new AI conversation:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1046
+    ]
+  },
+  {
+    "text": "Error fetching crypto statistics:",
+    "type": "string",
+    "lines": [
+      1061
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching crypto statistics:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1061
+    ]
+  },
+  {
+    "text": "Error fetching payment settings:",
+    "type": "string",
+    "lines": [
+      1077
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching payment settings:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1077
+    ]
+  },
+  {
+    "text": "Error fetching active announcements:",
+    "type": "string",
+    "lines": [
+      1093
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching active announcements:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1093
+    ]
+  },
+  {
+    "text": "Error fetching support email:",
+    "type": "string",
+    "lines": [
+      1109
+    ]
+  },
+  {
+    "text": "console.error(\"Error fetching support email:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1109
+    ]
+  },
+  {
+    "text": "Error al solicitar permisos de notificación:",
+    "type": "string",
+    "lines": [
+      1156
+    ]
+  },
+  {
+    "text": "console.error(\"Error al solicitar permisos de notificación:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1156
+    ]
+  },
+  {
+    "text": "Error displaying notification:",
+    "type": "string",
+    "lines": [
+      1186
+    ]
+  },
+  {
+    "text": "console.error(\"Error displaying notification:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1186
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"alert_claim_error\"));",
+    "type": "raw-text",
+    "lines": [
+      1274
+    ]
+  },
+  {
+    "text": "Error claiming mining:",
+    "type": "string",
+    "lines": [
+      1277
+    ]
+  },
+  {
+    "text": "console.error(\"Error claiming mining:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1277
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_toggle_miner\"));",
+    "type": "raw-text",
+    "lines": [
+      1305
+    ]
+  },
+  {
+    "text": "Error toggling mining:",
+    "type": "string",
+    "lines": [
+      1308
+    ]
+  },
+  {
+    "text": "console.error(\"Error toggling mining:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1308
+    ]
+  },
+  {
+    "text": "setUserLoginError(data.error || t(\"login_invalid_credentials\"));",
+    "type": "raw-text",
+    "lines": [
+      1450
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"alert_deposit_error\"));",
+    "type": "raw-text",
+    "lines": [
+      1507
+    ]
+  },
+  {
+    "text": "setBalanceError(data.error || t(\"balance_modify_error\"));",
+    "type": "raw-text",
+    "lines": [
+      1654
+    ]
+  },
+  {
+    "text": "setEditUserError(data.error || t(\"edit_user_profile_error\"));",
+    "type": "raw-text",
+    "lines": [
+      1695
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_toggle_user_status\"));",
+    "type": "raw-text",
+    "lines": [
+      1723
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_delete_user\"));",
+    "type": "raw-text",
+    "lines": [
+      1747
+    ]
+  },
+  {
+    "text": "Error al inyectar log:",
+    "type": "string",
+    "lines": [
+      1779
+    ]
+  },
+  {
+    "text": "console.error(\"Error al inyectar log:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1779
+    ]
+  },
+  {
+    "text": "Error al activar boost de red:",
+    "type": "string",
+    "lines": [
+      1800
+    ]
+  },
+  {
+    "text": "console.error(\"Error al activar boost de red:\", err);",
+    "type": "raw-text",
+    "lines": [
+      1800
+    ]
+  },
+  {
+    "text": "setLoginError(data.error || t(\"login_invalid_password\"));",
+    "type": "raw-text",
+    "lines": [
+      1827
+    ]
+  },
+  {
+    "text": "alert(t(\"alert_err_create_code\") + errData.error);",
+    "type": "raw-text",
+    "lines": [
+      1868
+    ]
+  },
+  {
+    "text": "alert(t(\"alert_err_update_code\") + errData.error);",
+    "type": "raw-text",
+    "lines": [
+      1893
+    ]
+  },
+  {
+    "text": "alert(t(\"alert_err_delete_code\") + errData.error);",
+    "type": "raw-text",
+    "lines": [
+      1913
+    ]
+  },
+  {
+    "text": "alert(t(\"alert_err_duplicate_code\") + errData.error);",
+    "type": "raw-text",
+    "lines": [
+      1957
+    ]
+  },
+  {
+    "text": "setPaymentSettingsError(data.error || t(\"payment_settings_error_msg\"));",
+    "type": "raw-text",
+    "lines": [
+      2147
+    ]
+  },
+  {
+    "text": "setAnnouncementError(data.error || t(\"announcement_error\"));",
+    "type": "raw-text",
+    "lines": [
+      2201
+    ]
+  },
+  {
+    "text": "Error toggling announcement:",
+    "type": "string",
+    "lines": [
+      2226
+    ]
+  },
+  {
+    "text": "console.error(\"Error toggling announcement:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2226
+    ]
+  },
+  {
+    "text": "Error deleting announcement:",
+    "type": "string",
+    "lines": [
+      2245
+    ]
+  },
+  {
+    "text": "console.error(\"Error deleting announcement:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2245
+    ]
+  },
+  {
+    "text": "Error sending support message:",
+    "type": "string",
+    "lines": [
+      2294
+    ]
+  },
+  {
+    "text": "console.error(\"Error sending support message:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2294
+    ]
+  },
+  {
+    "text": "Error sending suggestion:",
+    "type": "string",
+    "lines": [
+      2328
+    ]
+  },
+  {
+    "text": "console.error(\"Error sending suggestion:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2328
+    ]
+  },
+  {
+    "text": "text: data.reply || data.error || t(\"assistant_connection_failed\"),",
+    "type": "raw-text",
+    "lines": [
+      2381
+    ]
+  },
+  {
+    "text": "Error sending message to assistant:",
+    "type": "string",
+    "lines": [
+      2386
+    ]
+  },
+  {
+    "text": "console.error(\"Error sending message to assistant:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2386
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_update_support_email\"));",
+    "type": "raw-text",
+    "lines": [
+      2418
+    ]
+  },
+  {
+    "text": "Error updating support email:",
+    "type": "string",
+    "lines": [
+      2421
+    ]
+  },
+  {
+    "text": "console.error(\"Error updating support email:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2421
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_delete_suggestion\"));",
+    "type": "raw-text",
+    "lines": [
+      2439
+    ]
+  },
+  {
+    "text": "Error deleting suggestion:",
+    "type": "string",
+    "lines": [
+      2442
+    ]
+  },
+  {
+    "text": "console.error(\"Error deleting suggestion:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2442
+    ]
+  },
+  {
+    "text": "alert(data.error || t(\"err_resolve_message\"));",
+    "type": "raw-text",
+    "lines": [
+      2457
+    ]
+  },
+  {
+    "text": "Error resolving support message:",
+    "type": "string",
+    "lines": [
+      2460
+    ]
+  },
+  {
+    "text": "console.error(\"Error resolving support message:\", err);",
+    "type": "raw-text",
+    "lines": [
+      2460
+    ]
+  },
+  {
+    "text": "registerStatus.type === 'error' ? 'bg-red-950/35 border-red-900/50 text-red-300' :",
+    "type": "raw-text",
+    "lines": [
+      2931
+    ]
+  },
+  {
+    "text": "registerStatus.type === 'error' ? 'Acceso Denegado:' :",
+    "type": "raw-text",
+    "lines": [
+      2943
+    ]
+  },
+  {
+    "text": "Invitación Validada:",
+    "type": "string",
+    "lines": [
+      2945
+    ]
+  },
+  {
+    "text": "registerStatus.type === 'verified' ? 'Invitación Validada:' :",
+    "type": "raw-text",
+    "lines": [
+      2945
+    ]
+  },
+  {
+    "text": "¡Registro Completado!",
+    "type": "string",
+    "lines": [
+      2946
+    ]
+  },
+  {
+    "text": "'¡Registro Completado!'",
+    "type": "raw-text",
+    "lines": [
+      2946
+    ]
+  },
+  {
+    "text": "VIEW 1.5: SECURE USER (SOCIO) LOGIN SCREEN",
+    "type": "raw-text",
+    "lines": [
+      3119
+    ]
+  },
+  {
+    "text": "Terminal de seguridad de hardware Aura Vault. Ingrese su firma digital autorizada o clave maestra única.",
+    "type": "raw-text",
+    "lines": [
+      3287
+    ]
+  },
+  {
+    "text": "PANEL DE ADMINISTRACIÓN v2.4",
+    "type": "raw-text",
+    "lines": [
+      3308
+    ]
+  },
+  {
+    "text": "Los códigos de activación son códigos de un solo uso vinculados a planes VIP específicos. Cuando un usuario adquiere un plan, usted puede generarle uno de estos códigos. Al ingresarlo en su panel, se le acreditará la potencia ASIC y se activarán los dividendos correspondientes.",
+    "type": "raw-text",
+    "lines": [
+      3809
+    ]
+  },
+  {
+    "text": "log.type === 'error' ? 'bg-red-500/10 text-red-400 animate-pulse' :",
+    "type": "raw-text",
+    "lines": [
+      4141
+    ]
+  },
+  {
+    "text": "Gestiona, pausa o elimina avisos activos en la plataforma.",
+    "type": "raw-text",
+    "lines": [
+      4274
+    ]
+  },
+  {
+    "text": "Si se deja en blanco, el sistema generará un QR correcto automáticamente a partir de la dirección ingresada arriba.",
+    "type": "raw-text",
+    "lines": [
+      4672
+    ]
+  },
+  {
+    "text": "Herramienta para simular alertas del servidor ASIC, ataques de red DDoS repelidos, o notificaciones de retiro en tiempo real.",
+    "type": "raw-text",
+    "lines": [
+      5023
+    ]
+  },
+  {
+    "text": "No se pudo simular minado de bloque",
+    "type": "string",
+    "lines": [
+      5110
+    ]
+  },
+  {
+    "text": "console.error(\"No se pudo simular minado de bloque\", err);",
+    "type": "raw-text",
+    "lines": [
+      5110
+    ]
+  },
+  {
+    "text": "VIEW 1.7: IMMERSIVE USER (SOCIO) MINING DASHBOARD",
+    "type": "raw-text",
+    "lines": [
+      5525
+    ]
+  },
+  {
+    "text": "/* Locked State Panel - No plan active */",
+    "type": "raw-text",
+    "lines": [
+      6262
+    ]
+  },
+  {
+    "text": ": transferStatus.type === 'error'",
+    "type": "raw-text",
+    "lines": [
+      6572
+    ]
+  },
+  {
+    "text": "Las transferencias entre socios de la red AURA son inmediatas e irreversibles. Verifique minuciosamente la dirección de correo electrónico del destinatario antes de confirmar.",
+    "type": "raw-text",
+    "lines": [
+      6595
+    ]
+  },
+  {
+    "text": "Elige tu divisa de origen, ingresa el monto y convierte instantáneamente sin esperas.",
+    "type": "raw-text",
+    "lines": [
+      6692
+    ]
+  },
+  {
+    "text": "Adquiere un nodo ASIC dedicado y aumenta tu hashrate al instante. Todos los pagos se coordinan de forma segura a través de nuestro soporte exclusivo.",
+    "type": "raw-text",
+    "lines": [
+      6846
+    ]
+  },
+  {
+    "text": "Sincronizado vía protocolo criptográfico TLS 1.3 con clave pública SHA-256. Versión del terminal v2.844-VIP. Conexión directa a nodo descentralizado de testnet activa y verificado por Aura Systems.",
+    "type": "raw-text",
+    "lines": [
+      7147
+    ]
+  },
+  {
+    "text": "Lista cronológica completa de todas las transacciones, transferencias y retiros registrados en su cuenta VIP.",
+    "type": "raw-text",
+    "lines": [
+      7168
+    ]
+  },
+  {
+    "text": "Hace 3 días",
+    "type": "string",
+    "lines": [
+      7175
+    ]
+  },
+  {
+    "text": "Hace 4 días",
+    "type": "string",
+    "lines": [
+      7176
+    ]
+  },
+  {
+    "text": "Autenticación de socio VIP desde",
+    "type": "string",
+    "lines": [
+      7176
+    ]
+  },
+  {
+    "text": "Manténgase al día de los anuncios oficiales, parches del pool minero y eventos del sistema.",
+    "type": "raw-text",
+    "lines": [
+      7226
+    ]
+  },
+  {
+    "text": "Escribe un mensaje técnico si tienes inconvenientes con tus contratos, pasarela de pago o balances. Se enviará una copia directa a la dirección auditada.",
+    "type": "raw-text",
+    "lines": [
+      7321
+    ]
+  },
+  {
+    "text": "Cualquier socio puede enviar ideas, recomendaciones de rendimiento o críticas constructivas. Tus sugerencias aparecerán en el panel del administrador para mejorar la plataforma.",
+    "type": "raw-text",
+    "lines": [
+      7378
+    ]
+  },
+  {
+    "text": "Para tener acceso ilimitado al chat de asistencia en tiempo real operado por nuestra IA avanzada, debes poseer al menos un contrato activo de hashrate en Aura Mining.",
+    "type": "raw-text",
+    "lines": [
+      7503
+    ]
+  },
+  {
+    "text": "⚠️ Inválido",
+    "type": "string",
+    "lines": [
+      8206
+    ]
+  },
+  {
+    "text": "Aura AI • Soporte VIP",
+    "type": "raw-text",
+    "lines": [
+      8348
+    ]
+  },
+  {
+    "text": "🚀 ¿Cómo compro un plan?",
+    "type": "raw-text",
+    "lines": [
+      8475
+    ]
+  },
+  {
+    "text": "💳 ¿Qué red usar?",
+    "type": "raw-text",
+    "lines": [
+      8481
+    ]
+  },
+  {
+    "text": "🔍 ¿Verificación de pagos?",
+    "type": "raw-text",
+    "lines": [
+      8487
+    ]
+  },
+  {
+    "text": "⚡ ¿Retirar ganancias?",
+    "type": "raw-text",
+    "lines": [
+      8493
+    ]
+  },
+  {
+    "text": "MODAL 7: FULL USER PROFILE EDITOR (EXCLUSIVO ADMINISTRADOR)",
+    "type": "raw-text",
+    "lines": [
+      8528
+    ]
+  },
+  {
+    "text": "MODAL: CREAR CÓDIGO DE ACTIVACIÓN VIP (ADMIN ONLY)",
+    "type": "raw-text",
+    "lines": [
+      8818
+    ]
+  },
+  {
+    "text": "MODAL: EDITAR CÓDIGO DE ACTIVACIÓN VIP (ADMIN ONLY)",
+    "type": "raw-text",
+    "lines": [
+      8900
+    ]
+  }
+]

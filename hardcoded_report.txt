@@ -1,0 +1,46 @@
+Found 44 potential hardcoded lines:
+
+195: const [selectedAdminLanguage, setSelectedAdminLanguage] = useState<string>("en");
+226: if (["es", "en", "fr"].includes(code)) {
+249: ["es", "en", "fr"].forEach((l) => {
+434: if (urlLang && ["es", "en", "fr"].includes(urlLang)) {
+453: const [supportEmail, setSupportEmail] = useState('soporte@auramining.io');
+457: const [supportStatus, setSupportStatus] = useState<{ type: 'idle' | 'success' | 'error', message: string }>({ type: 'idle', message: '' });
+461: const [suggestionStatus, setSuggestionStatus] = useState<{ type: 'idle' | 'success' | 'error', message: string }>({ type: 'idle', message: '' });
+521: const [convertStatus, setConvertStatus] = useState<{ type: 'idle' | 'success' | 'error', message: string }>({ type: 'idle', message: '' });
+547: const [injectLogType, setInjectLogType] = useState<'success' | 'error' | 'info' | 'warning'>('info');
+574: const [activationStatus, setActivationStatus] = useState<{ type: 'idle' | 'loading' | 'success' | 'error', message: string }>({ type: 'idle', message: "" });
+594: type: 'success' | 'error' | 'idle' | 'checking' | 'verified';
+602: type: 'idle' | 'success' | 'error' | 'loading';
+652: status: { type: 'idle' as 'idle' | 'success' | 'error', message: "" }
+2056: const res = await fetch("/api/user/activate-plan", {
+2662: <span>${(currentUser.balance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+2774: const isGold = plan.id === 'oro';
+2775: const isLegendary = plan.id === 'legendario';
+2779: className={`relative group rounded-3xl bg-black/80 border-2 ${plan.borderColor} p-6 transition-all duration-300 flex flex-col justify-between hover:shadow-2xl hover:shadow-[#D90429]/10`}
+2797: <span className={`text-[10px] uppercase font-extrabold tracking-widest font-mono block ${plan.textColor}`}>
+2812: <span className={`text-lg font-black font-mono ${plan.textColor}`}>
+2821: <span className={`${plan.textColor} font-bold text-base leading-none shrink-0`}>✓</span>
+2830: setSelectedBuyPlan(plan);
+2930: registerStatus.type === 'error' ? 'bg-red-950/35 border-red-900/50 text-red-300' :
+2936: {registerStatus.type === 'error' && <ShieldAlert className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />}
+3995: <span>${(u.balance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+4140: log.type === 'error' ? 'bg-red-500/10 text-red-400 animate-pulse' :
+4746: <span>{users.reduce((acc, u) => acc + (u.balance ?? 0), 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+5881: <span>{(currentUser.balance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+5918: <span>{((currentUser.hashrate ?? 0) * 0.15).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+6008: ${cryptoStats.crypto.bitcoin.usd.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+6024: ${cryptoStats.crypto.ethereum.usd.toLocaleString('en-US', { minimumFractionDigits: 2 })}
+6520: <span>{(currentUser.balance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
+6571: : transferStatus.type === 'error'
+6761: `$${(currentUser.balance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+6763: `$${(currentUser.minedBalance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+6850: const isGold = plan.id === 'oro';
+6851: const isLegendary = plan.id === 'legendario';
+6855: className={`relative group rounded-3xl bg-black/80 border-2 ${plan.borderColor} p-6 transition-all duration-300 flex flex-col justify-between hover:shadow-2xl hover:shadow-[#D90429]/10`}
+6873: <span className={`text-[10px] uppercase font-extrabold tracking-widest font-mono block ${plan.textColor}`}>
+6888: <span className={`text-lg font-black font-mono ${plan.textColor}`}>
+6897: <span className={`${plan.textColor} font-bold text-base leading-none shrink-0`}>✓</span>
+6906: setSelectedBuyPlan(plan);
+7887: <span>${(balanceModalUser.balance ?? 0).toLocaleString('en-US', { minimumFractionDigits: 2 })}</span>
+8141: referrerPolicy="no-referrer"

@@ -1,0 +1,6 @@
+{
+  "name": "AURA MINING",
+  "description": "Plataforma de procesamiento de hash rate descentralizada y segura con registro exclusivo por códigos de invitación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
